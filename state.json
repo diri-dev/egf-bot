@@ -1,0 +1,40 @@
+{
+  "mood": "casually curious",
+  "mood_intensity": 42.0,
+  "energy": 68.0,
+  "life_events": [
+    {
+      "summary": "Still adjusting to first-year studio deadlines and chaotic morning commutes at Lebanese University",
+      "started_at": "2026-12-26T10:00:00+00:00",
+      "last_updated": "2026-12-26T10:00:00+00:00",
+      "intensity": 52.0,
+      "ttl_days": 4.0
+    }
+  ],
+  "relationship": {
+    "familiarity": 14.0,
+    "affection": 8.0,
+    "respect": 16.0,
+    "trust": 10.0,
+    "fear_or_discomfort": 0.0
+  },
+  "hidden": {
+    "repair_tendency": 66.0,
+    "conflict_cooldown_until": null,
+    "distance_level": 0.0,
+    "rupture_count": 0,
+    "last_energy_update_at": "2026-12-26T10:00:00+00:00"
+  },
+  "activity": {
+    "last_user_message_at": null,
+    "last_bot_message_at": null,
+    "last_bot_action": null,
+    "last_proactive_at": null,
+    "last_proactive_check_at": null,
+    "proactive_today_count": 0,
+    "proactive_today_date": null,
+    "unread_streak": 0
+  },
+  "last_decay_at": null,
+  "conversation_started_at": "2026-12-26T10:00:00+00:00"
+}
